@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>heppy one month luvv mwahhh <3 🤍</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', Arial, sans-serif;
+      background: linear-gradient(#fdecef, #ffffff);
+      overflow-x: hidden;
+      color: #333;
+    }
+
+    section {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+      animation: fadeIn 1.5s ease;
+    }
+
+    h1 {
+      font-size: 2.4em;
+      margin: 15px 0;
+    }
+
+    p {
+      font-size: 1.15em;
+      max-width: 600px;
+      line-height: 1.6;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 14px 30px;
+      border-radius: 30px;
+      border: none;
+      background: #ff8fab;
+      color: white;
+      font-size: 1em;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    /* Image card */
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+      max-width: 320px;
+      margin-bottom: 20px;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 15px;
+    }
+
+    a {
+      color: #ff6f91;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    /* Floating hearts */
+    .heart {
+      position: fixed;
+      bottom: -20px;
+      font-size: 18px;
+      color: #ff9ecf;
+      animation: floatUp linear infinite;
+      opacity: 0.8;
+      pointer-events: none;
+    }
+
+    @keyframes floatUp {
+      from {
+        transform: translateY(0) scale(1);
+        opacity: 0.8;
+      }
+      to {
+        transform: translateY(-120vh) scale(1.4);
+        opacity: 0;
+      }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+<script>
+  const password = "27-06-09"; // <- change to your own secret
+  let input = prompt("Enter what i gave okayy plslss 🤍");
+
+  if(input !== password){
+    alert("Oops! Wrong password 💔");
+    window.location.href = "https://www.google.com"; // redirect if wrong
+  }
+</script>
+<!-- PAGE 1 -->
+<section>
+  <div class="card">
+    <img src="YOUR_IMAGE.jpg" alt="mwahmwahh">
+  </div>
+
+  <h1>Heieie princessss 🤍</h1>
+  <p>2 days late but everyday w you is special🤍.</p>
+
+  <button onclick="document.getElementById('page2').scrollIntoView({behavior:'smooth'})">
+    Enter
+  </button>
+</section>
+
+<!-- PAGE 2 -->
+<section id="page2">
+  <h1>Happy One Month 🤍</h1>
+
+  <p>
+    i wud have to make another code to fit in js how much i luv uuu.<br>
+    ur wayyyyyyy more amazing than u think u are and js keep being u🤍 TYSMMM🤍 .<br>
+    I Luvv u sooososoososoo muchhhhh🤍🤍 ur lit the Best Part ml ilysmmm🤍.
+  </p>
+
+  <p style="margin-top:18px;">
+    🎵 <a href="https://www.youtube.com/watch?v=xRzbLQ_WKPs&t=33s" target="_blank">click clickkk</a>
+  </p>
+</section>
+
+<script>
+  function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 8000);
+  }
+
+  setInterval(createHeart, 600);
+</script>
+
+</body>
+</html>
